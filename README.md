@@ -1,2 +1,2 @@
-# taveriqtechnologiesng.com
+# taveriqtechnologies.com
 TAVERIQWEBSITE
